@@ -6,4 +6,4 @@ Solution: 面向agent 粒度的checkpoint。
 (3）Agent不同状态参数更新频率在时间尺度上显著不同。
 Solution: 事件驱动型checkpoints
 (4) Agent failure 存在延时性。
-Solution: require multiple checkpoints（指数级）
+Solution: require multiple checkpoints（指数回滚恢复）
