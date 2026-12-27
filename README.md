@@ -1,4 +1,4 @@
-Agent checkpoint:
+Agent OS checkpoint 背景调查，现存技术方案，挑战与解决方案:
 (1) The volume of content checkpoints is large:
 Solution: 基于语义（面向结果）的checkpoint.
 (2）agent复杂依赖关系、参数、事物、token信息存储在不同的存储层级和介质上（cache, dram, ssd, nvm, HDDs, remote storage）
