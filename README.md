@@ -7,3 +7,7 @@ Solution: 面向agent 粒度的checkpoint。
 Solution: 事件驱动型checkpoints
 (4) Agent failure 存在延时性。
 Solution: require multiple checkpoints（指数回滚恢复）
+
+++++++++ 2026-12-28 to 2027-01-3 ++++++++++++
+(1) PPT 编写
+(2) 
